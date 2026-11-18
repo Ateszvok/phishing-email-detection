@@ -1,0 +1,150 @@
+{
+  "measured_at_utc": "2026-10-26T13:27:46.030640+00:00",
+  "dataset": {
+    "filename": "Nazario_5.csv",
+    "sha256": "afef69828165619ced6661ca14a95444a1db82c7b25ae9c2619bbbb108844a44",
+    "record_url": "https://zenodo.org/records/8339691",
+    "labels": {
+      "0": "normal",
+      "1": "phishing"
+    }
+  },
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "software": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "cleaning": {
+    "raw_rows": 3065,
+    "empty_rows_removed": 0,
+    "conflicting_label_rows_removed": 0,
+    "duplicate_rows_removed": 40,
+    "clean_rows": 3025,
+    "class_counts": {
+      "1": 1528,
+      "0": 1497
+    }
+  },
+  "split": {
+    "seed": 42,
+    "test_fraction": 0.2,
+    "stratified": true,
+    "train_rows": 2420,
+    "test_rows": 605,
+    "train_class_counts": {
+      "1": 1222,
+      "0": 1198
+    },
+    "test_class_counts": {
+      "1": 306,
+      "0": 299
+    },
+    "exact_content_overlap": 0,
+    "exact_text_overlap": 0
+  },
+  "model": {
+    "name": "TF-IDF + MultinomialNB",
+    "text_columns": [
+      "subject",
+      "body"
+    ],
+    "max_features": 20000,
+    "vocabulary_size": 20000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "strip_accents": "unicode",
+    "min_df": 1,
+    "alpha": 1.0,
+    "fit_on_training_only": true
+  },
+  "baseline": {
+    "accuracy": 0.9933884297520661,
+    "precision": 0.9870967741935484,
+    "recall": 1.0,
+    "f1": 0.9935064935064936,
+    "confusion_matrix": [
+      [
+        295,
+        4
+      ],
+      [
+        0,
+        306
+      ]
+    ],
+    "classification_report": {
+      "normal": {
+        "precision": 1.0,
+        "recall": 0.9866220735785953,
+        "f1-score": 0.9932659932659933,
+        "support": 299.0
+      },
+      "phishing": {
+        "precision": 0.9870967741935484,
+        "recall": 1.0,
+        "f1-score": 0.9935064935064936,
+        "support": 306.0
+      },
+      "accuracy": 0.9933884297520661,
+      "macro avg": {
+        "precision": 0.9935483870967742,
+        "recall": 0.9933110367892977,
+        "f1-score": 0.9933862433862435,
+        "support": 605.0
+      },
+      "weighted avg": {
+        "precision": 0.9934737403359103,
+        "recall": 0.9933884297520661,
+        "f1-score": 0.9933876347099488,
+        "support": 605.0
+      }
+    }
+  },
+  "risk_config": {
+    "version": 1,
+    "description": "Előzetesen rögzített demonstrációs szabályok; a pontszám nem valószínűség. A kategóriák nem rendelkeznek külön igazolt címkékkel.",
+    "weights": {
+      "model_positive": 30,
+      "sender_syntax_invalid": 5,
+      "reply_to_domain_mismatch": 10,
+      "url_ip_host": 15,
+      "url_http": 5,
+      "url_punycode": 5,
+      "url_shortener": 5,
+      "url_userinfo": 10,
+      "urgency": 10,
+      "credential_request": 10,
+      "dangerous_attachment_extension": 25
+    },
+    "thresholds": {
+      "medium": 30,
+      "high": 60
+    }
+  },
+  "risk_category_counts_on_test": {
+    "alacsony": 295,
+    "közepes": 310,
+    "magas": 0
+  },
+  "feature_coverage_on_clean_dataset": {
+    "text_checked_rows": 3025,
+    "sender_available_rows": 3023,
+    "reply_to_comparable_rows": 0,
+    "attachments_known_rows": 0,
+    "rows_with_url_extracted_from_text": 1012
+  },
+  "code_sha256": {
+    "dataset.py": "1c48098f899f5174882af1704e95180cb5f912d5338329b36f9e1d70eab41b35",
+    "features.py": "575f305dcf3aa0cd33bafedbe9a9f5d3333e62295f3c9aa99f441cba10061f72",
+    "train.py": "878f548d874f71fdd98163710ad22282f0de80b28b3dbe572ec3b5051cc77124",
+    "risk_config.json": "9331af943702ae2faa5e801131d308580cef95acca41dc5a708727aeb120bce2"
+  }
+}

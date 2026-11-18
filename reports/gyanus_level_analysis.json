@@ -1,0 +1,75 @@
+{
+  "predicted_label": 1,
+  "classification": "adathalász",
+  "model_score_uncalibrated": 0.9967744405281378,
+  "risk": {
+    "score": 100,
+    "category": "magas",
+    "reasons": [
+      {
+        "feature": "model_positive",
+        "points": 30,
+        "reason": "A szöveges modell adathalásznak sorolta a levelet."
+      },
+      {
+        "feature": "reply_to_domain_mismatch",
+        "points": 10,
+        "reason": "A feladó és a válaszcím domainje eltér."
+      },
+      {
+        "feature": "url_ip_host",
+        "points": 15,
+        "reason": "Legalább egy link IP-címet tartalmaz domain helyett."
+      },
+      {
+        "feature": "url_http",
+        "points": 5,
+        "reason": "Legalább egy link HTTP-sémát használ."
+      },
+      {
+        "feature": "urgency",
+        "points": 10,
+        "reason": "Sürgető kifejezés található a szövegben."
+      },
+      {
+        "feature": "credential_request",
+        "points": 10,
+        "reason": "Hozzáféréshez vagy érzékeny adathoz kapcsolódó kifejezés található."
+      },
+      {
+        "feature": "dangerous_attachment_extension",
+        "points": 25,
+        "reason": "Futtatható vagy aktív tartalmú mellékletre utaló kiterjesztés."
+      }
+    ],
+    "unknown_checks": []
+  },
+  "features": {
+    "sender_known": true,
+    "sender_syntax_invalid": false,
+    "reply_to_domain_mismatch": true,
+    "url_count": 1,
+    "invalid_url_count": 0,
+    "url_ip_host": true,
+    "url_http": true,
+    "url_punycode": false,
+    "url_shortener": false,
+    "url_userinfo": false,
+    "urgency": true,
+    "urgency_terms": [
+      "urgent",
+      "immediately",
+      "account will be suspended"
+    ],
+    "credential_request": true,
+    "credential_terms": [
+      "password",
+      "verify your account",
+      "login"
+    ],
+    "attachments_known": true,
+    "attachment_count": 1,
+    "dangerous_attachment_extension": true
+  },
+  "interpretation": "A modellpontszám nincs kalibrálva. A kockázati pontszám szabályalapú jelzés, nem bizonyított valószínűség."
+}

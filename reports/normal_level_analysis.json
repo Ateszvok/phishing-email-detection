@@ -1,0 +1,31 @@
+{
+  "predicted_label": 0,
+  "classification": "normál",
+  "model_score_uncalibrated": 0.2324004578927361,
+  "risk": {
+    "score": 0,
+    "category": "alacsony",
+    "reasons": [],
+    "unknown_checks": []
+  },
+  "features": {
+    "sender_known": true,
+    "sender_syntax_invalid": false,
+    "reply_to_domain_mismatch": false,
+    "url_count": 0,
+    "invalid_url_count": 0,
+    "url_ip_host": false,
+    "url_http": false,
+    "url_punycode": false,
+    "url_shortener": false,
+    "url_userinfo": false,
+    "urgency": false,
+    "urgency_terms": [],
+    "credential_request": false,
+    "credential_terms": [],
+    "attachments_known": true,
+    "attachment_count": 0,
+    "dangerous_attachment_extension": false
+  },
+  "interpretation": "A modellpontszám nincs kalibrálva. A kockázati pontszám szabályalapú jelzés, nem bizonyított valószínűség."
+}

@@ -1,0 +1,8 @@
+{
+  "dataset_integrity": "passed",
+  "saved_model_vs_saved_predictions": "passed",
+  "recomputed_metrics_vs_report": "passed",
+  "split_membership_and_no_exact_text_overlap": "passed",
+  "model_scores_vs_export": "passed",
+  "code_checksums": "passed"
+}
