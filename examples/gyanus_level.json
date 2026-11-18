@@ -1,0 +1,8 @@
+{
+  "description": "Kitalált bemutatólevél. Nem része a tanítóhalmaznak vagy a teljesítménymérésnek.",
+  "sender": "IT Support <support@vallalat.example>",
+  "reply_to": "helpdesk@ellenorzes.example",
+  "subject": "Urgent: verify your account immediately",
+  "body": "Your account will be suspended. Verify your account and enter your password immediately at http://192.0.2.25/login. Open the attached verification tool.",
+  "attachments": ["verification.pdf.exe"]
+}
