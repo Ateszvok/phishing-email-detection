@@ -1,8 +1,0 @@
-{
-  "description": "Kitalált bemutatólevél. Nem része a tanítóhalmaznak vagy a teljesítménymérésnek.",
-  "sender": "Anna <anna@vallalat.example>",
-  "reply_to": "anna@vallalat.example",
-  "subject": "Project meeting on Tuesday",
-  "body": "Hello team, our project meeting is scheduled for Tuesday at ten. Please bring the latest project notes. We will discuss the delivery schedule. Thank you, Anna.",
-  "attachments": []
-}
