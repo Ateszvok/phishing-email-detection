@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "description": "Előzetesen rögzített demonstrációs szabályok; a pontszám nem valószínűség. A kategóriák nem rendelkeznek külön igazolt címkékkel.",
+  "weights": {
+    "model_positive": 30,
+    "sender_syntax_invalid": 5,
+    "reply_to_domain_mismatch": 10,
+    "url_ip_host": 15,
+    "url_http": 5,
+    "url_punycode": 5,
+    "url_shortener": 5,
+    "url_userinfo": 10,
+    "urgency": 10,
+    "credential_request": 10,
+    "dangerous_attachment_extension": 25
+  },
+  "thresholds": {"medium": 30, "high": 60}
+}

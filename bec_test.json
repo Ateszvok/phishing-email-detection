@@ -1,0 +1,22 @@
+{
+  "test_type": "synthetic_BEC_positive_only",
+  "measured_at_utc": "2026-11-17T16:26:51.521525+00:00",
+  "data_sources": {
+    "BEC-1-human.csv": "f78630d795fbfb3967a4e6c88057184078b207b762ab8fa6646f8a63cabe61e3",
+    "BEC-2-human.csv": "ae818988b4fce7d25a8d02ac46825e4ca80f39b1b0d770017e82f4fd3463064c"
+  },
+  "model_sha256": "f10b27172fd8d4e58793e147ed19a689cd77e924d6656c138fb2fa500810adcb",
+  "raw_rows": 299,
+  "human_ratings_raw": {
+    "positive": 296,
+    "neutral": 3
+  },
+  "excluded_nonpositive_rows": 3,
+  "empty_positive_rows_removed": 0,
+  "duplicate_positive_rows_removed": 42,
+  "tested_positive_BEC_emails": 254,
+  "detected_as_phishing": 202,
+  "missed_as_normal": 52,
+  "bec_detection_rate_recall": 0.7952755905511811,
+  "note": "Szintetikus BEC-mintakon mert felismeresi arany. Legitim kontrollhalmaz nelkul accuracy, precision es F1 nem szamithato. A teszt nem igazolja a vallalati kontextus megerteset."
+}
